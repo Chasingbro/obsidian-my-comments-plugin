@@ -1,0 +1,314 @@
+.my-comments-root {
+  margin-top: 0.7rem;
+  padding-top: 0.55rem;
+  border-top: 1px solid var(--background-modifier-border);
+}
+
+.my-comments-header {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 0.35rem;
+  margin-bottom: 0.55rem;
+}
+
+.my-comments-header h4 {
+  margin: 0;
+  font-size: 0.86rem;
+  font-weight: 600;
+  color: var(--text-normal);
+}
+
+.my-comments-toolbar {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 0.25rem;
+}
+
+.my-comments-toolbar-select,
+.my-comments-input-select,
+.my-comments-author-input,
+.my-comments-composer textarea,
+.my-comments-editor-input {
+  background: var(--background-primary);
+  border: 1px solid var(--background-modifier-border);
+  border-radius: 6px;
+  color: var(--text-normal);
+  transition: border-color 120ms ease, box-shadow 120ms ease, background-color 120ms ease;
+}
+
+.my-comments-toolbar-select,
+.my-comments-input-select,
+.my-comments-author-input,
+.my-comments-toolbar-action {
+  height: 26px;
+  font-size: 0.75rem;
+  padding: 0 0.4rem;
+}
+
+.my-comments-toolbar-action,
+.my-comments-actions button,
+.my-comments-composer-actions button {
+  border: 1px solid var(--background-modifier-border);
+  border-radius: 6px;
+  background: var(--background-primary);
+  color: var(--text-muted);
+}
+
+.my-comments-icon-btn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 22px;
+  height: 22px;
+  min-width: 22px;
+  padding: 0;
+  border: 1px solid var(--background-modifier-border);
+  border-radius: 6px;
+  background: var(--background-primary);
+  color: var(--text-muted);
+  cursor: pointer;
+}
+
+.my-comments-icon-btn svg {
+  width: 13px;
+  height: 13px;
+}
+
+.my-comments-toolbar-action:hover,
+.my-comments-actions button:hover,
+.my-comments-composer-actions button:hover {
+  background: var(--background-modifier-hover);
+  color: var(--text-normal);
+}
+
+.my-comments-icon-btn:hover {
+  background: var(--background-modifier-hover);
+  color: var(--text-normal);
+}
+
+.my-comments-toolbar-select:focus,
+.my-comments-input-select:focus,
+.my-comments-author-input:focus,
+.my-comments-composer textarea:focus,
+.my-comments-editor-input:focus {
+  outline: none;
+  border-color: var(--interactive-accent);
+  box-shadow: 0 0 0 2px color-mix(in srgb, var(--interactive-accent) 28%, transparent);
+}
+
+.my-comments-list {
+  display: flex;
+  flex-direction: column;
+  gap: 0.45rem;
+}
+
+.my-comments-card {
+  border: 1px solid var(--background-modifier-border);
+  border-radius: 7px;
+  padding: 0.45rem 0.55rem;
+  background: var(--background-primary-alt);
+}
+
+.my-comments-card.is-reply {
+  background: color-mix(in srgb, var(--background-primary-alt) 85%, var(--interactive-accent) 5%);
+  border-left: 2px solid color-mix(in srgb, var(--interactive-accent) 65%, var(--background-modifier-border));
+}
+
+.my-comments-card-title {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 0.3rem;
+  margin-bottom: 0.22rem;
+  font-size: 0.78rem;
+  color: var(--text-normal);
+}
+
+.my-comments-meta {
+  display: flex;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 0.25rem;
+}
+
+.my-comments-edited-hint {
+  font-size: 0.7rem;
+  color: var(--text-muted);
+}
+
+.my-comments-actions {
+  display: flex;
+  align-items: center;
+  gap: 0.22rem;
+}
+
+.my-comments-actions button {
+  font-size: 0.69rem;
+  padding: 0.08rem 0.36rem;
+}
+
+.my-comments-actions button.is-danger {
+  color: var(--text-error);
+  border-color: color-mix(in srgb, var(--text-error) 30%, var(--background-modifier-border));
+}
+
+.my-comments-icon-btn.is-danger {
+  color: var(--text-error);
+  border-color: color-mix(in srgb, var(--text-error) 30%, var(--background-modifier-border));
+}
+
+.my-comments-reply-hint {
+  display: inline-flex;
+  align-items: center;
+  width: fit-content;
+  margin-bottom: 0.2rem;
+  border: none;
+  background: transparent;
+  padding: 0;
+  color: var(--text-faint);
+  font-size: 0.7rem;
+  text-decoration: none;
+  cursor: pointer;
+}
+
+.my-comments-reply-hint:hover {
+  color: var(--text-accent);
+  text-decoration: underline;
+}
+
+.my-comments-parent-preview {
+  font-size: 0.7rem;
+  color: var(--text-muted);
+  border: 1px solid var(--background-modifier-border);
+  background: var(--background-primary);
+  border-radius: 5px;
+  padding: 0.25rem 0.38rem;
+  margin-bottom: 0.3rem;
+}
+
+.my-comments-tags {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.2rem;
+  margin: 0 0 0.28rem;
+}
+
+.my-comments-tag {
+  font-size: 0.65rem;
+  line-height: 1.2;
+  padding: 0.08rem 0.35rem;
+  border-radius: 999px;
+  border: 1px solid var(--background-modifier-border);
+  background: var(--background-secondary);
+  color: var(--text-muted);
+}
+
+.my-comments-body {
+  font-size: 0.8rem;
+  line-height: 1.42;
+}
+
+.my-comments-card.is-located {
+  border-color: var(--interactive-accent);
+  box-shadow: 0 0 0 2px color-mix(in srgb, var(--interactive-accent) 26%, transparent);
+}
+
+.my-comments-composer {
+  margin-top: 0.65rem;
+  padding-top: 0.55rem;
+  border-top: 1px solid var(--background-modifier-border);
+  display: flex;
+  flex-direction: column;
+  gap: 0.35rem;
+}
+
+.my-comments-state-banner {
+  border: 1px solid var(--background-modifier-border);
+  border-left: 2px solid var(--interactive-accent);
+  border-radius: 5px;
+  padding: 0.22rem 0.42rem;
+  background: var(--background-primary-alt);
+  font-size: 0.7rem;
+  color: var(--text-muted);
+}
+
+.my-comments-composer textarea,
+.my-comments-editor-input {
+  width: 100%;
+  min-height: 74px;
+  padding: 0.38rem 0.45rem;
+  resize: vertical;
+  font-size: 0.76rem;
+  line-height: 1.35;
+}
+
+.my-comments-tag-selector {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.45rem;
+  font-size: 0.72rem;
+  color: var(--text-muted);
+}
+
+.my-comments-tag-selector label {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.2rem;
+}
+
+.my-comments-composer-actions {
+  display: flex;
+  justify-content: flex-end;
+  gap: 0.3rem;
+}
+
+.my-comments-composer-actions button {
+  padding: 0.12rem 0.5rem;
+  font-size: 0.72rem;
+}
+
+.my-comments-composer-actions .my-comments-icon-btn {
+  width: 24px;
+  height: 24px;
+}
+
+.my-comments-orphan-list {
+  max-height: 220px;
+  overflow: auto;
+  border: 1px solid var(--background-modifier-border);
+  border-radius: 6px;
+  padding: 0.45rem 0.8rem;
+  background: var(--background-primary-alt);
+}
+
+/* 日期分组分隔线 */
+.my-comments-date-divider {
+  display: flex;
+  align-items: center;
+  margin: 0.6rem 0 0.35rem;
+  font-size: 0.7rem;
+  color: var(--text-muted);
+  gap: 0.4rem;
+}
+
+.my-comments-date-divider::before,
+.my-comments-date-divider::after {
+  content: '';
+  flex: 1;
+  height: 1px;
+  background: var(--background-modifier-border);
+}
+
+.my-comments-date-divider span {
+  white-space: nowrap;
+  padding: 0 0.2rem;
+}
+
+/* 重置按钮有激活过滤时高亮 */
+.my-comments-icon-btn.has-active-filters {
+  color: var(--text-accent);
+  border-color: var(--interactive-accent);
+}

@@ -1,0 +1,10 @@
+{
+  "id": "my-comments",
+  "name": "My Comments",
+  "version": "0.1.0",
+  "minAppVersion": "1.5.0",
+  "description": "Comment panel for Markdown notes with sidecar comment files.",
+  "author": "my-test",
+  "authorUrl": "",
+  "isDesktopOnly": false
+}
